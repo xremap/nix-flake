@@ -22,7 +22,7 @@
 
     # The Rust source for xremap
     xremap = {
-      url = "github:k0kubun/xremap?ref=v0.15.18";
+      url = "github:k0kubun/xremap?ref=v0.15.20";
       flake = false;
     };
   };
